@@ -1101,7 +1101,7 @@ h1 {
     const thFinal = 1.5 * Math.PI - aT;
     const delta = (((thFinal - th0) % TAU) + TAU) % TAU;
     const extra = delta + (3 + Math.floor(Math.random() * 2)) * TAU;
-    const dur = reduceMq.matches ? 900 : 1800 + Math.random() * 500;
+    const dur = reduceMq.matches ? 90 : 180 + Math.random() * 50;
     let last = indexAt(theta);
     const step = (now) => {
       const t = Math.min(1, (now - t0) / dur);
@@ -1134,7 +1134,7 @@ h1 {
     updateStatus(w.text + ' was picked.');
     say('win', w.count >= 3 ? w.text + ' ENCORE\u00a0? Quel culot.' : w.text + ', au tableau. Tout de suite.');
     clearTimeout(idleTimer); idleTimer = setTimeout(goIdle, 9000);
-    winSound(); burst(); setTimeout(() => openReveal(w, color), reduceMq.matches ? 0 : 250);
+    winSound(); burst(); setTimeout(() => openReveal(w, color), reduceMq.matches ? 0 : 25);
   }
 
   /* ---------- reveal ---------- */
